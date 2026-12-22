@@ -62,3 +62,4 @@ Set up your MIDI channel map on the 16-part rack before you load a single instru
 Sampletank 4 is a trademark of IK Multimedia. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Instrument names and library contents belong to their respective owners.
 
 <!-- m:160bf03f1b -->
+
